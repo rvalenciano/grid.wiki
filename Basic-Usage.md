@@ -83,6 +83,12 @@ At the bottom of the modal, there are 3 buttons to use.
 
 One of the most important features, you can jump to the COBIT strategy in the other tab. It will display with a yellow square like in the following image.
 
+Let's notice in the node description the related COBIT strategy:
+
+![cobitrelatedstrategy](https://user-images.githubusercontent.com/5366444/30786374-e15a6a70-a131-11e7-8ab2-58fd6626b9e8.png)
+
+If we click the button will go to the other COBIT tab and display this:
+
 ![cobithighlighted](https://user-images.githubusercontent.com/5366444/30786345-e0e6bbb6-a131-11e7-8414-fb61d106b2ea.png)
 
 You can return to the grid page and it will keep the added nodes even if they are not saved, since we're using the local storage of the browser to keep this elements in the session. (this will clear only if you log out or open other browser).
@@ -99,7 +105,15 @@ Having the following scenario:
 
 We could add an objective node.
 
+![addobjectivenode](https://user-images.githubusercontent.com/5366444/30786347-e0e9fe98-a131-11e7-9c58-e8d803cfa119.png)
+
+Which will result in:
+
 ![objectivenode](https://user-images.githubusercontent.com/5366444/30786363-e131de48-a131-11e7-8724-42c3ecd9f613.png)
+
+If we double click in the objective image:
+
+![objectivenodedetail](https://user-images.githubusercontent.com/5366444/30786364-e132044a-a131-11e7-8b73-5cbdcc8b265c.png)
 
 ### How to save the grid? 
 
@@ -113,4 +127,30 @@ Here you can name your grid and also a list of existing grids will appear.
 
 Just click in loading and select the grid you want to load:
 
-![load](https://user-images.githubusercontent.com/5366444/30786358-e11a3568-a131-11e7-943d-35e40d0dbff9.png)
+![load](https://user-images.githubusercontent.com/5366444/30786358-e11a3568-a131-11e7-943d-35e40d0dbff9.png)\
+
+### Filtering elements in the Grid
+
+To filter elements, we have a multiple select box that will contain all listed COBIT strategies.
+
+![filter](https://user-images.githubusercontent.com/5366444/30786361-e1242e38-a131-11e7-85d2-9da6d584716c.png)
+
+We can pick multiple options to filter.
+
+![multipleoptionsselected](https://user-images.githubusercontent.com/5366444/30786362-e1274280-a131-11e7-81c3-752667e7edfb.png)
+
+If we have a scenario with two different strategy nodes:
+
+![scenariofilter](https://user-images.githubusercontent.com/5366444/30786376-e160d3b0-a131-11e7-8b9d-8511049f741a.png)
+
+And we filter for each of the strategies ...
+
+![filtering1](https://user-images.githubusercontent.com/5366444/30786355-e1093b78-a131-11e7-80f4-775288a9a6e8.png)
+
+Or
+
+![filtering2](https://user-images.githubusercontent.com/5366444/30786355-e1093b78-a131-11e7-80f4-775288a9a6e8.png)
+
+Also, if edges are related to them, they will be filtered.
+
+_Please notice that filtering doesn't dissapear or delete nodes/edges, they just prevent them from displaying._
