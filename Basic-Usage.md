@@ -72,6 +72,8 @@ Fill a name, description and 1 to N existing strategy goals to relate to. An obj
 
 Once added the node, will display in the canvas. With this node, if you double click, it will display a details modal.
 
+_Please notice that when adding a node, this will have effects only in your current session. For persisting this changes in the database, save the grid._
+
 
 ![nodestrategydescription](https://user-images.githubusercontent.com/5366444/30786371-e14f3c5e-a131-11e7-8345-71e3932f56c2.png)
 
@@ -79,7 +81,36 @@ At the bottom of the modal, there are 3 buttons to use.
 
 ![bottom](https://user-images.githubusercontent.com/5366444/30786372-e1557e66-a131-11e7-8ba0-17330d804ba5.png)
 
-_Please notice that when adding a node, this will have effects only in your current session. For persisting this changes in the database, save the grid._
+One of the most important features, you can jump to the COBIT strategy in the other tab. It will display with a yellow square like in the following image.
 
+![cobithighlighted](https://user-images.githubusercontent.com/5366444/30786345-e0e6bbb6-a131-11e7-8414-fb61d106b2ea.png)
+
+You can return to the grid page and it will keep the added nodes even if they are not saved, since we're using the local storage of the browser to keep this elements in the session. (this will clear only if you log out or open other browser).
+
+If you delete the node, it will delete it from the current grid.
 
 _Please notice that when deleting the grid or node, this will have effects only in your current session. For persisting this changes in the database, save the grid._
+
+#### Add a new objective node
+
+Having the following scenario:
+
+![scenario](https://user-images.githubusercontent.com/5366444/30786357-e11848d4-a131-11e7-9f22-a327620fb5bb.png)
+
+We could add an objective node.
+
+![objectivenode](https://user-images.githubusercontent.com/5366444/30786363-e131de48-a131-11e7-8724-42c3ecd9f613.png)
+
+### How to save the grid? 
+
+Just click the button related to save grid. It will display the following modal.
+
+![saving grid](https://user-images.githubusercontent.com/5366444/30786369-e147adfe-a131-11e7-8a48-12c3d005d53c.png)
+
+Here you can name your grid and also a list of existing grids will appear.
+
+### Loading a grid
+
+Just click in loading and select the grid you want to load:
+
+![load](https://user-images.githubusercontent.com/5366444/30786358-e11a3568-a131-11e7-943d-35e40d0dbff9.png)
