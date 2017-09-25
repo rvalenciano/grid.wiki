@@ -56,5 +56,30 @@ At the right, you can see the canvas where the nodes will show. If you click on 
 
 ![addnode](https://user-images.githubusercontent.com/5366444/30786351-e10018fe-a131-11e7-9156-89cc13fe5fa0.png)
 
+The modal will change depending of the type of node you're gonna add.
+
+![typenode](https://user-images.githubusercontent.com/5366444/30786378-e171b892-a131-11e7-97ac-8824d6453aa9.png)
+
+* Strategy Node:
+
+Fill a name, description, a percentage of the overall goal and a COBIT related strategy.
+
+* Objective Node:
+
+Fill a name, description and 1 to N existing strategy goals to relate to. An objective node shouldn't exist without strategy goals related.
+
+![addedstrategynode](https://user-images.githubusercontent.com/5366444/30786352-e101bed4-a131-11e7-8a03-0382eb1acd31.png)
+
+Once added the node, will display in the canvas. With this node, if you double click, it will display a details modal.
+
+
+![nodestrategydescription](https://user-images.githubusercontent.com/5366444/30786371-e14f3c5e-a131-11e7-8345-71e3932f56c2.png)
+
+At the bottom of the modal, there are 3 buttons to use.
+
+![bottom](https://user-images.githubusercontent.com/5366444/30786372-e1557e66-a131-11e7-8ba0-17330d804ba5.png)
+
+_Please notice that when adding a node, this will have effects only in your current session. For persisting this changes in the database, save the grid._
+
 
 _Please notice that when deleting the grid or node, this will have effects only in your current session. For persisting this changes in the database, save the grid._
