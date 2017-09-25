@@ -154,3 +154,10 @@ Or
 Also, if edges are related to them, they will be filtered.
 
 _Please notice that filtering doesn't dissapear or delete nodes/edges, they just prevent them from displaying._
+
+
+### Cleaning Local Storage
+
+To clean local storage, just go to profile page. There will be a green button to clean local storage. This will clean stored grid when you navigate between different pages around the site.
+
+![clean local storage](https://user-images.githubusercontent.com/5366444/30792063-a46a20ea-a174-11e7-8746-2b62386081d7.png)
